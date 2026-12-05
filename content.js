@@ -3,17 +3,17 @@
 window.AUREL_CONTENT = {
   en: {
     title: 'Aurel Server: a home media server on your Android phone',
-    description: 'Jellyfin and Transmission run natively on one Android phone or TV box. No root, no containers, no cloud account.',
+    description: 'Pick a movie or series and your phone downloads it, files it, adds subtitles and shows it in Jellyfin. No root, no containers, no cloud account.',
     nav: { download: 'Download', how: 'How it works', services: 'Services', lang: 'العربية' },
     hero: {
       eyebrow: 'Home media server · Android ARM64',
       h1a: 'Your phone is',
       h1b: 'the',
       serif: 'server',
-      sub: 'Jellyfin and Transmission run natively on one Android phone or TV box. No root, no containers, no cloud account.',
+      sub: 'Pick a movie or series and your phone downloads it, files it, adds subtitles and shows it in Jellyfin. No root, no containers, no cloud account.',
       cta: 'Download the APK',
       cta2: 'See how it works',
-      note: 'Beta · about 150 MB, the Jellyfin runtime is inside',
+      note: 'Version 2.0 · about 150 MB, the Jellyfin runtime is inside',
     },
     status: {
       title: 'Server',
@@ -24,16 +24,16 @@ window.AUREL_CONTENT = {
       active: 'Downloading',
     },
     route: {
-      eyebrow: 'From link to library',
-      title: 'One file, four stops',
+      eyebrow: 'From title to library',
+      title: 'One title, four stops',
       readout: 'Downloaded',
       steps: [
-        { k: '01', title: 'Add', body: 'Paste a magnet link or open a .torrent. Transmission takes it on port 9091.' },
-        { k: '02', title: 'Download', body: 'The file lands in Downloads/movies or Downloads/series on the phone.' },
-        { k: '03', title: 'Organize', body: 'The name is read, the title and year found, and the file copied into Movies/ or TV/. Every 10 minutes, or by hand with a preview and undo.' },
+        { k: '01', title: 'Choose', body: 'Search or browse in Discover and pick a movie, an episode, or a whole season. Your stream addons supply the sources.' },
+        { k: '02', title: 'Download', body: 'Transmission takes the magnet on port 9091 and downloads only the files you asked for.' },
+        { k: '03', title: 'File', body: 'The file is moved into Movies/ or TV/ with the right name, the task and its files are deleted the way you set, and subtitles are saved beside it.' },
         { k: '04', title: 'Watch', body: 'Jellyfin rescans on port 8096. Play it in the app, or on any screen on the same Wi-Fi.' },
       ],
-      nodes: ['Magnet', 'Transmission', 'Organizer', 'Jellyfin'],
+      nodes: ['Discover', 'Transmission', 'Library', 'Jellyfin'],
       fileIn: 'the.quiet.harbour.2023.1080p.web.mkv',
       fileOut: 'Movies/The Quiet Harbour (2023)/',
     },
@@ -43,7 +43,7 @@ window.AUREL_CONTENT = {
       items: [
         { port: '8096', name: 'Jellyfin', body: 'Your library, playback and transcoding. Unpacked from the app on first launch.' },
         { port: '9091', name: 'Transmission', body: 'The torrent client, with its own screen in the app.' },
-        { port: '7071', name: 'LAN API', body: 'Optional and off by default. Health and Transmission control for your own scripts.' },
+        { port: 'Addons', name: 'Your sources', body: 'Cinemeta lists titles by default; add other catalog addons if you like. Stream and subtitle addons start empty: you choose them.' },
       ],
     },
     setup: {
@@ -60,24 +60,24 @@ window.AUREL_CONTENT = {
     folders: { eyebrow: 'Where files go', title: 'Folders you can read' },
     close: {
       word: 'AUREL SERVER',
-      line: 'Free and open source under GPLv3. Debug-signed beta builds for sideloading.',
+      line: 'Free and open source under GPLv3. Debug-signed builds for sideloading.',
       cta: 'Get the latest build',
       source: 'Source on GitHub',
     },
   },
   ar: {
     title: 'Aurel Server: خادم وسائط منزلي على هاتف أندرويد',
-    description: 'يعمل Jellyfin وTransmission مباشرة على هاتف أندرويد أو جهاز TV واحد. بلا روت ولا حاويات ولا حساب سحابي.',
+    description: 'اختر فيلماً أو مسلسلاً فينزّله هاتفك ويرتّبه ويضيف الترجمة ويعرضه في Jellyfin. بلا روت ولا حاويات ولا حساب سحابي.',
     nav: { download: 'تنزيل', how: 'كيف يعمل', services: 'الخدمات', lang: 'English' },
     hero: {
       eyebrow: 'خادم وسائط منزلي · أندرويد ARM64',
       h1a: 'هاتفك هو',
       h1b: '',
       serif: 'الخادم',
-      sub: 'يعمل Jellyfin وTransmission مباشرة على هاتف أندرويد أو جهاز TV واحد. بلا روت ولا حاويات ولا حساب سحابي.',
+      sub: 'اختر فيلماً أو مسلسلاً فينزّله هاتفك ويرتّبه ويضيف الترجمة ويعرضه في Jellyfin. بلا روت ولا حاويات ولا حساب سحابي.',
       cta: 'نزّل ملف APK',
       cta2: 'شاهد كيف يعمل',
-      note: 'تجريبي · نحو 150 ميغابايت، بيئة Jellyfin مضمّنة فيه',
+      note: 'الإصدار 2.0 · نحو 150 ميغابايت، بيئة Jellyfin مضمّنة فيه',
     },
     status: {
       title: 'الخادم',
@@ -88,16 +88,16 @@ window.AUREL_CONTENT = {
       active: 'جاري التنزيل',
     },
     route: {
-      eyebrow: 'من الرابط إلى المكتبة',
-      title: 'ملف واحد، أربع محطات',
+      eyebrow: 'من العمل إلى المكتبة',
+      title: 'عمل واحد، أربع محطات',
       readout: 'تم تنزيل',
       steps: [
-        { k: '01', title: 'أضف', body: 'الصق رابط magnet أو افتح ملف ‎.torrent. يستلمه Transmission على المنفذ 9091.' },
-        { k: '02', title: 'نزّل', body: 'يُحفظ الملف في Downloads/movies أو Downloads/series على الهاتف.' },
-        { k: '03', title: 'رتّب', body: 'يُقرأ الاسم ويُعرف العنوان والسنة، ثم يُنسخ الملف إلى Movies/ أو TV/. كل 10 دقائق، أو يدويًا مع معاينة وتراجع.' },
+        { k: '01', title: 'اختر', body: 'ابحث أو تصفّح في «اكتشف» واختر فيلمًا أو حلقة أو موسمًا كاملًا. إضافات المصادر التي تختارها تقدّم الروابط.' },
+        { k: '02', title: 'نزّل', body: 'يستلم Transmission الرابط على المنفذ 9091 وينزّل الملفات التي طلبتها فقط.' },
+        { k: '03', title: 'رتّب', body: 'يُنقل الملف إلى Movies/ أو TV/ بالاسم الصحيح، وتُحذف المهمة وملفاتها بالطريقة التي حددتها، وتُحفظ الترجمة بجانبه.' },
         { k: '04', title: 'شاهد', body: 'يعيد Jellyfin الفحص على المنفذ 8096. شغّله في التطبيق أو على أي شاشة في نفس شبكة Wi-Fi.' },
       ],
-      nodes: ['Magnet', 'Transmission', 'المنظّم', 'Jellyfin'],
+      nodes: ['اكتشف', 'Transmission', 'المكتبة', 'Jellyfin'],
       fileIn: 'the.quiet.harbour.2023.1080p.web.mkv',
       fileOut: 'Movies/The Quiet Harbour (2023)/',
     },
@@ -107,7 +107,7 @@ window.AUREL_CONTENT = {
       items: [
         { port: '8096', name: 'Jellyfin', body: 'مكتبتك والتشغيل وتحويل الصيغ. يُفك من التطبيق عند التشغيل الأول.' },
         { port: '9091', name: 'Transmission', body: 'برنامج التورنت، وله شاشته الخاصة في التطبيق.' },
-        { port: '7071', name: 'واجهة الشبكة المحلية', body: 'اختيارية ومعطّلة افتراضيًا. حالة الخادم والتحكم في Transmission لسكربتاتك.' },
+        { port: 'Addons', name: 'مصادرك', body: 'تعرض Cinemeta الأعمال افتراضيًا، ويمكنك إضافة إضافات فهرس أخرى. إضافات المصادر والترجمة تبدأ فارغة: أنت تختارها.' },
       ],
     },
     setup: {
@@ -124,7 +124,7 @@ window.AUREL_CONTENT = {
     folders: { eyebrow: 'أين تذهب الملفات', title: 'مجلدات واضحة' },
     close: {
       word: 'AUREL SERVER',
-      line: 'مجاني ومفتوح المصدر برخصة GPLv3. إصدارات تجريبية موقّعة للتثبيت اليدوي.',
+      line: 'مجاني ومفتوح المصدر برخصة GPLv3. إصدارات موقّعة للتثبيت اليدوي.',
       cta: 'احصل على أحدث إصدار',
       source: 'الشيفرة على GitHub',
     },
